@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="https://xiaosang.cc/neon-survivors/">▶ Play Online</a>
+  <a href="https://tools.xiaosang.cc/neon-survivors/">▶ Play Online</a>
   ·
   <a href="https://github.com/holynova/neon-survivors">GitHub Repository</a>
 </p>
